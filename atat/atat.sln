@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "atat", "atat\atat.csproj", "{2CA9D9DE-C7A6-40BC-AFC1-3724A5917F64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CA9D9DE-C7A6-40BC-AFC1-3724A5917F64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CA9D9DE-C7A6-40BC-AFC1-3724A5917F64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CA9D9DE-C7A6-40BC-AFC1-3724A5917F64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CA9D9DE-C7A6-40BC-AFC1-3724A5917F64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE513F2F-4DF8-43F6-B270-1E7739087986}
+	EndGlobalSection
+EndGlobal
